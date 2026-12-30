@@ -22,6 +22,9 @@
     <!-- AGY-TIFFANY-SIDEBAR-KEEP-MOTION-2026-12-30: agy PC sidebar replaces Jarvis drawer; motion kept from TIFFANY-NAV-SIZE-MOTION (0.46s cubic-bezier(.22,1,.36,1) slide + item stagger) -->
     <style>
       @media (max-width:767px){
+        header>div:first-child{height:56px!important;padding:0 16px!important}
+        header>div:first-child>button{font-size:19px!important;letter-spacing:.24em!important;line-height:1!important}
+        div[class*="top-[68px]"][class*="overflow-y-auto"]{top:56px!important}
         div[class*="top-[68px]"][class*="overflow-y-auto"]{animation:pnx-side-in .46s cubic-bezier(.22,1,.36,1);will-change:transform}
         div[class*="top-[68px]"][class*="overflow-y-auto"].pnx-closing{animation:none;transform:translateX(-104%);transition:transform .46s cubic-bezier(.22,1,.36,1)}
         @keyframes pnx-side-in{from{transform:translateX(-104%)}to{transform:translateX(0)}}
